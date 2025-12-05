@@ -1,0 +1,454 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ETF\\vvs\\provjera\\TenderApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|e:\\etf\\vvs\\provjera\\tenderapp\\services\\offerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|solutionrelative:services\\offerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|e:\\etf\\vvs\\provjera\\tenderapp\\models\\offer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|solutionrelative:models\\offer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3292FF4B-8B2F-4A11-8518-3533A6C52BF3}|..\\TenderApp.Tests\\TenderApp.Tests.csproj|e:\\etf\\vvs\\provjera\\tenderapp.tests\\offer-services-tests\\offerserviceadditionaltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3292FF4B-8B2F-4A11-8518-3533A6C52BF3}|..\\TenderApp.Tests\\TenderApp.Tests.csproj|e:\\etf\\vvs\\provjera\\tenderapp.tests\\offer-services-tests\\offerservicebasictests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3292FF4B-8B2F-4A11-8518-3533A6C52BF3}|..\\TenderApp.Tests\\TenderApp.Tests.csproj|e:\\etf\\vvs\\provjera\\tenderapp.tests\\auth-service-tests\\authservice_checkrole_tests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3292FF4B-8B2F-4A11-8518-3533A6C52BF3}|..\\TenderApp.Tests\\TenderApp.Tests.csproj|e:\\etf\\vvs\\provjera\\tenderapp.tests\\auth-service-tests\\authservice_checkpasswordstrength_tests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|e:\\etf\\vvs\\provjera\\tenderapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|e:\\etf\\vvs\\provjera\\tenderapp\\models\\authresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|solutionrelative:models\\authresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|e:\\etf\\vvs\\provjera\\tenderapp\\models\\tender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|solutionrelative:models\\tender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|e:\\etf\\vvs\\provjera\\tenderapp\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|e:\\etf\\vvs\\provjera\\tenderapp\\utils\\hashhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|solutionrelative:utils\\hashhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|e:\\etf\\vvs\\provjera\\tenderapp\\utils\\ihashhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|solutionrelative:utils\\ihashhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|e:\\etf\\vvs\\provjera\\tenderapp\\utils\\passwordpolicyadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|solutionrelative:utils\\passwordpolicyadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|e:\\etf\\vvs\\provjera\\tenderapp\\utils\\passwordpolicy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|solutionrelative:utils\\passwordpolicy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|e:\\etf\\vvs\\provjera\\tenderapp\\utils\\ipasswordpolicy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|solutionrelative:utils\\ipasswordpolicy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|e:\\etf\\vvs\\provjera\\tenderapp\\utils\\algorithms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|solutionrelative:utils\\algorithms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|e:\\etf\\vvs\\provjera\\tenderapp\\data\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|solutionrelative:data\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|e:\\etf\\vvs\\provjera\\tenderapp\\models\\offerresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480B161F-566F-0749-7E0C-D589C4019C35}|TenderApp.csproj|solutionrelative:models\\offerresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_VerifyPassword_Tests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_CheckPasswordStrength_Tests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_CheckUsername_Tests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ETF\\vvs\\moje\\TenderApp.Tests\\Utils_PasswordPolicy_Tests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_Register_Tests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ETF\\vvs\\moje\\TenderApp.Tests\\TenderApp.Tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_CheckUserExists_Tests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_LockUser_Tests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OfferService.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp\\Services\\OfferService.cs",
+              "RelativeDocumentMoniker": "Services\\OfferService.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp\\Services\\OfferService.cs",
+              "RelativeToolTip": "Services\\OfferService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:47:07.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OfferServiceBasicTests.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp.Tests\\offer-services-tests\\OfferServiceBasicTests.cs",
+              "RelativeDocumentMoniker": "..\\TenderApp.Tests\\offer-services-tests\\OfferServiceBasicTests.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp.Tests\\offer-services-tests\\OfferServiceBasicTests.cs",
+              "RelativeToolTip": "..\\TenderApp.Tests\\offer-services-tests\\OfferServiceBasicTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:46:24.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService_CheckRole_Tests.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp.Tests\\auth-service-tests\\AuthService_CheckRole_Tests.cs",
+              "RelativeDocumentMoniker": "..\\TenderApp.Tests\\auth-service-tests\\AuthService_CheckRole_Tests.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp.Tests\\auth-service-tests\\AuthService_CheckRole_Tests.cs",
+              "RelativeToolTip": "..\\TenderApp.Tests\\auth-service-tests\\AuthService_CheckRole_Tests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:42:42.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OfferServiceAdditionalTests.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp.Tests\\offer-services-tests\\OfferServiceAdditionalTests.cs",
+              "RelativeDocumentMoniker": "..\\TenderApp.Tests\\offer-services-tests\\OfferServiceAdditionalTests.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp.Tests\\offer-services-tests\\OfferServiceAdditionalTests.cs",
+              "RelativeToolTip": "..\\TenderApp.Tests\\offer-services-tests\\OfferServiceAdditionalTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:42:28.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthService_CheckPasswordStrength_Tests.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp.Tests\\auth-service-tests\\AuthService_CheckPasswordStrength_Tests.cs",
+              "RelativeDocumentMoniker": "..\\TenderApp.Tests\\auth-service-tests\\AuthService_CheckPasswordStrength_Tests.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp.Tests\\auth-service-tests\\AuthService_CheckPasswordStrength_Tests.cs",
+              "RelativeToolTip": "..\\TenderApp.Tests\\auth-service-tests\\AuthService_CheckPasswordStrength_Tests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:42:35.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Offer.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp\\Models\\Offer.cs",
+              "RelativeDocumentMoniker": "Models\\Offer.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp\\Models\\Offer.cs",
+              "RelativeToolTip": "Models\\Offer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:27:18.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PasswordPolicyAdapter.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp\\Utils\\PasswordPolicyAdapter.cs",
+              "RelativeDocumentMoniker": "Utils\\PasswordPolicyAdapter.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp\\Utils\\PasswordPolicyAdapter.cs",
+              "RelativeToolTip": "Utils\\PasswordPolicyAdapter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:26:27.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IPasswordPolicy.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp\\Utils\\IPasswordPolicy.cs",
+              "RelativeDocumentMoniker": "Utils\\IPasswordPolicy.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp\\Utils\\IPasswordPolicy.cs",
+              "RelativeToolTip": "Utils\\IPasswordPolicy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:26:17.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IHashHelper.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp\\Utils\\IHashHelper.cs",
+              "RelativeDocumentMoniker": "Utils\\IHashHelper.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp\\Utils\\IHashHelper.cs",
+              "RelativeToolTip": "Utils\\IHashHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:26:15.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Algorithms.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp\\Utils\\Algorithms.cs",
+              "RelativeDocumentMoniker": "Utils\\Algorithms.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp\\Utils\\Algorithms.cs",
+              "RelativeToolTip": "Utils\\Algorithms.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:26:14.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HashHelper.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp\\Utils\\HashHelper.cs",
+              "RelativeDocumentMoniker": "Utils\\HashHelper.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp\\Utils\\HashHelper.cs",
+              "RelativeToolTip": "Utils\\HashHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:26:08.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Database.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp\\Data\\Database.cs",
+              "RelativeDocumentMoniker": "Data\\Database.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp\\Data\\Database.cs",
+              "RelativeToolTip": "Data\\Database.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:25:39.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:08:29.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthResult.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp\\Models\\AuthResult.cs",
+              "RelativeDocumentMoniker": "Models\\AuthResult.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp\\Models\\AuthResult.cs",
+              "RelativeToolTip": "Models\\AuthResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:04:54.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Tender.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp\\Models\\Tender.cs",
+              "RelativeDocumentMoniker": "Models\\Tender.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp\\Models\\Tender.cs",
+              "RelativeToolTip": "Models\\Tender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:04:56.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthService_VerifyPassword_Tests.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_VerifyPassword_Tests.cs",
+              "RelativeDocumentMoniker": "..\\..\\moje\\TenderApp.Tests\\AuthService_VerifyPassword_Tests.cs",
+              "ToolTip": "E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_VerifyPassword_Tests.cs",
+              "RelativeToolTip": "..\\..\\moje\\TenderApp.Tests\\AuthService_VerifyPassword_Tests.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T21:35:47.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OfferResult.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp\\Models\\OfferResult.cs",
+              "RelativeDocumentMoniker": "Models\\OfferResult.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp\\Models\\OfferResult.cs",
+              "RelativeToolTip": "Models\\OfferResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:04:56.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\AuthService.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp\\Services\\AuthService.cs",
+              "RelativeToolTip": "Services\\AuthService.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAUwL8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:10:01.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PasswordPolicy.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\provjera\\TenderApp\\Utils\\PasswordPolicy.cs",
+              "RelativeDocumentMoniker": "Utils\\PasswordPolicy.cs",
+              "ToolTip": "E:\\ETF\\vvs\\provjera\\TenderApp\\Utils\\PasswordPolicy.cs",
+              "RelativeToolTip": "Utils\\PasswordPolicy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T21:23:37.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthService_CheckPasswordStrength_Tests.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_CheckPasswordStrength_Tests.cs",
+              "RelativeDocumentMoniker": "..\\..\\moje\\TenderApp.Tests\\AuthService_CheckPasswordStrength_Tests.cs",
+              "ToolTip": "E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_CheckPasswordStrength_Tests.cs",
+              "RelativeToolTip": "..\\..\\moje\\TenderApp.Tests\\AuthService_CheckPasswordStrength_Tests.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwCAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T22:04:20.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthService_CheckUsername_Tests.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_CheckUsername_Tests.cs",
+              "RelativeDocumentMoniker": "..\\..\\moje\\TenderApp.Tests\\AuthService_CheckUsername_Tests.cs",
+              "ToolTip": "E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_CheckUsername_Tests.cs",
+              "RelativeToolTip": "..\\..\\moje\\TenderApp.Tests\\AuthService_CheckUsername_Tests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T21:47:02.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Utils_PasswordPolicy_Tests.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\moje\\TenderApp.Tests\\Utils_PasswordPolicy_Tests.cs",
+              "RelativeDocumentMoniker": "..\\..\\moje\\TenderApp.Tests\\Utils_PasswordPolicy_Tests.cs",
+              "ToolTip": "E:\\ETF\\vvs\\moje\\TenderApp.Tests\\Utils_PasswordPolicy_Tests.cs",
+              "RelativeToolTip": "..\\..\\moje\\TenderApp.Tests\\Utils_PasswordPolicy_Tests.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAqwDYAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T21:32:15.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthService_Register_Tests.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_Register_Tests.cs",
+              "RelativeDocumentMoniker": "..\\..\\moje\\TenderApp.Tests\\AuthService_Register_Tests.cs",
+              "ToolTip": "E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_Register_Tests.cs",
+              "RelativeToolTip": "..\\..\\moje\\TenderApp.Tests\\AuthService_Register_Tests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T21:32:30.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TenderApp.Tests.csproj",
+              "DocumentMoniker": "E:\\ETF\\vvs\\moje\\TenderApp.Tests\\TenderApp.Tests.csproj",
+              "RelativeDocumentMoniker": "..\\..\\moje\\TenderApp.Tests\\TenderApp.Tests.csproj",
+              "ToolTip": "E:\\ETF\\vvs\\moje\\TenderApp.Tests\\TenderApp.Tests.csproj",
+              "RelativeToolTip": "..\\..\\moje\\TenderApp.Tests\\TenderApp.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-15T14:22:47.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AuthService_CheckUserExists_Tests.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_CheckUserExists_Tests.cs",
+              "RelativeDocumentMoniker": "..\\..\\moje\\TenderApp.Tests\\AuthService_CheckUserExists_Tests.cs",
+              "ToolTip": "E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_CheckUserExists_Tests.cs",
+              "RelativeToolTip": "..\\..\\moje\\TenderApp.Tests\\AuthService_CheckUserExists_Tests.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAIAwwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T21:28:56.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AuthService_LockUser_Tests.cs",
+              "DocumentMoniker": "E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_LockUser_Tests.cs",
+              "RelativeDocumentMoniker": "..\\..\\moje\\TenderApp.Tests\\AuthService_LockUser_Tests.cs",
+              "ToolTip": "E:\\ETF\\vvs\\moje\\TenderApp.Tests\\AuthService_LockUser_Tests.cs",
+              "RelativeToolTip": "..\\..\\moje\\TenderApp.Tests\\AuthService_LockUser_Tests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T21:28:58.784Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

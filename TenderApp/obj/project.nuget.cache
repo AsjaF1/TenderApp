@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "cdom5zjiYfA=",
+  "success": true,
+  "projectFilePath": "E:\\ETF\\vvs\\provjera\\TenderApp\\TenderApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\fifi\\.nuget\\packages\\castle.core\\5.1.1\\castle.core.5.1.1.nupkg.sha512",
+    "C:\\Users\\fifi\\.nuget\\packages\\coverlet.collector\\6.0.4\\coverlet.collector.6.0.4.nupkg.sha512",
+    "C:\\Users\\fifi\\.nuget\\packages\\moq\\4.20.72\\moq.4.20.72.nupkg.sha512",
+    "C:\\Users\\fifi\\.nuget\\packages\\system.diagnostics.eventlog\\6.0.0\\system.diagnostics.eventlog.6.0.0.nupkg.sha512",
+    "C:\\Users\\fifi\\.nuget\\packages\\microsoft.net.sdk.compilers.toolset\\9.0.300\\microsoft.net.sdk.compilers.toolset.9.0.300.nupkg.sha512"
+  ],
+  "logs": []
+}
